@@ -21,7 +21,7 @@ packages:
   - apps/*
 
 overrides:
-  '@nuxt/devtools': 3.4.2
+  '@nuxt/devtools': 3.4.4
   better-sqlite3: 13.0.3
 
 allowBuilds:
