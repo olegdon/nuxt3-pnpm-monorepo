@@ -10,6 +10,6 @@
     "@nuxt/kit": "4.7.1"
   },
   "devDependencies": {
-    "@tsconfig/recommended": "1.0.13"
+    "@tsconfig/recommended": "1.0.14"
   }
 }
