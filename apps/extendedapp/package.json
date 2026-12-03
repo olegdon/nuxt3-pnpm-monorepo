@@ -19,7 +19,7 @@
     "@devstdo/webapp": "workspace:*",
     "nuxt": "4.7.1",
     "pinia": "4.0.3",
-    "vue": "3.5.43",
+    "vue": "3.5.47",
     "vue-router": "5.4.0"
   },
   "devDependencies": {
