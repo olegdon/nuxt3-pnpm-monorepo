@@ -19,7 +19,7 @@
     "@devstdo/translations": "workspace:*",
     "@nuxt/image": "2.2.1",
     "@nuxtjs/color-mode": "4.2.0",
-    "@nuxtjs/i18n": "10.6.0",
+    "@nuxtjs/i18n": "10.8.0",
     "@nuxtjs/robots": "6.2.3",
     "@nuxtjs/sitemap": "8.6.2",
     "@pinia/nuxt": "1.0.3",
