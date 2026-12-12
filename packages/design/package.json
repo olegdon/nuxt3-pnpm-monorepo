@@ -33,7 +33,7 @@
     "@vueuse/core": "15.1.0",
     "autoprefixer": "10.7.1",
     "pinia": "4.1.0",
-    "playwright": "1.65.2",
+    "playwright": "1.66.0",
     "postcss": "8.5.35",
     "postcss-nested": "8.0.1",
     "storybook": "10.6.10",
