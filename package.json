@@ -24,7 +24,7 @@
     "test:e2e": "playwright test"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "9.5.1",
+    "@antfu/eslint-config": "10.0.0",
     "@playwright/test": "1.66.0",
     "@types/node": "24.19.5",
     "@typescript/native": "npm:typescript@7.0.2",
