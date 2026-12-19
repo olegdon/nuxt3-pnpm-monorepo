@@ -27,7 +27,7 @@
     "@storybook/vue3": "10.6.10",
     "@storybook/vue3-vite": "10.6.10",
     "@types/node": "24.19.5",
-    "@vitejs/plugin-vue": "6.1.1",
+    "@vitejs/plugin-vue": "6.1.2",
     "@vue/tsconfig": "0.9.1",
     "@vueuse/components": "15.1.0",
     "@vueuse/core": "15.1.0",
