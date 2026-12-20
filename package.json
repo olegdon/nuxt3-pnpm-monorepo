@@ -27,7 +27,7 @@
     "@antfu/eslint-config": "9.5.1",
     "@playwright/test": "1.66.1",
     "@types/node": "24.19.5",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "better-sqlite3": "13.2.0",
     "concurrently": "10.1.0",
     "eslint": "10.17.0",
